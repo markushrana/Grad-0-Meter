@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grad-O-Meter | Graduation Day Special</title>
+</head>
+
+<body>
+  <div class="background-overlay"></div>
+  <div class="flash-effect" id="flash"></div>
+
+  <div id="app">
+    <header class="header">
+      <p>2026年度 令和八年度 卒業式</p>
+      <h1>サクラ・メーター</h1>
+    </header>
+
+    <main id="main-content">
+      <div class="camera-container" id="camera-section">
+        <video id="video-feed" autoplay playsinline></video>
+        <div class="camera-overlay">
+          <div class="target-frame"></div>
+        </div>
+        <button class="capture-btn" id="capture-btn">
+          <div class="capture-btn-inner"></div>
+        </button>
+
+        <div class="analyzing-overlay" id="analyzing">
+          <div class="spinner"></div>
+          <p>Analyzing Graduation Vibe...</p>
+        </div>
+      </div>
+
+      <div class="result-card" id="result-section">
+        <div class="score-circle">
+          <span class="score" id="score-value">98</span>
+          <span class="label">卒業レベル</span>
+        </div>
+        <h2 class="status-label" id="status-text">首席のオーラ！</h2>
+        <p id="comment-text">あなたの未来はサクラのように満開です。</p>
+        <button class="retry-btn" id="retry-btn">もう一度撮る</button>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>2026年度 卒業おめでとうございます</p>
+      <div class="sparkle">🌸</div>
+    </footer>
+
+    <canvas id="photo-canvas" style="display: none;"></canvas>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>
